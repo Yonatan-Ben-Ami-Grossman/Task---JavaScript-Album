@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+    <meta charset="UTF-8">
+    <title>My Computer Album</title>
+    <script type="text/javascript">
+                var currImg = 1;
+                var maxImg = 4;
+
+                function nextImg() {
+                    currImg++;
+                    if (currImg > maxImg) {
+                        currImg = 1;
+                    }
+                    document.getElementById("albumImg").src = "Image" + currImg + ".jpg";
+                }
+
+                function prevImg() {
+                    currImg--;
+                    if (currImg < 1) {
+                        currImg = maxImg;
+                    }
+                    document.getElementById("albumImg").src = "Image" + currImg + ".jpg";
+                }
+    </script>
+</head>
+<body>
+    <div style="text-align: center;">
+        <h3>My Computer Album</h3>
+        <button type="button" onclick="prevImg()">Previous</button>
+        <button type="button" onclick="nextImg()">Next</button>
+        <br><br>
+        <img id="albumImg" src="Image1.jpg" style="width: 400px;">
+    </div>
+</body>
+</html>
